@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+twilio
+chromadb
+sentence-transformers
+ollama
+openai
+python-dotenv
+requests
+python-multipart
+pydantic
